@@ -21,11 +21,20 @@ to upload videos to that channel. This policy explains what data the app accesse
 </ul>
 <p>The app does not access email, contacts, files, or any other Google data, and it does not access
 accounts other than the one that signed in.</p>
+<p>For topic research the app also uses the YouTube Data API with an API key (no sign-in) to read
+<strong>public</strong> search results: the titles, view counts and channel subscriber counts of public
+YouTube Shorts in the channel's subject areas. This is used only to see which topics and title styles are
+popular, so the channel can make its own original videos about them. No videos are downloaded and no
+personal data of other users is collected.</p>
 
 <h2>How data is used and stored</h2>
 <p>Video statistics are used only to measure which uploaded videos perform best. The sign-in token and
 statistics are stored locally on the channel owner's own computer. They are not sold, shared with, or
 transferred to third parties, and are not used for advertising.</p>
+<p>Public research data (titles and counts of other channels' videos) is kept locally for at most
+<strong>30 days</strong> and then deleted automatically; search results are refreshed every few hours.
+Text of public video titles may be sent to the Anthropic Claude API, which the app uses to write
+scripts, only to classify title styles and suggest topics.</p>
 
 <h2>YouTube API Services</h2>
 <p>The app uses YouTube API Services. By using it you are also bound by the
@@ -36,10 +45,11 @@ Access can be revoked at any time from the
 
 <h2>Deleting data</h2>
 <p>Revoking access stops the app from using the account. Deleting the app's local data folder removes all
-stored tokens and statistics.</p>
+stored tokens, statistics and research data. The channel owner can ask for deletion at any time by writing
+to the contact address below; it is completed within 7 days.</p>
 
 <h2>Contact</h2>
 <p>Questions about this policy: <a href="mailto:watchtimeviralclipz@gmail.com">watchtimeviralclipz@gmail.com</a></p>
-<p><a href="index.html">Back to home</a></p>
+<p><a href="index.html">Back to home</a> · <a href="terms.html">Terms of Service</a></p>
 </body>
 </html>
